@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sign Up Form</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>Sign Up</h2>
+
+        <form>
+
+            <!-- Section 1: Basic Info -->
+            <div class="section">
+
+                <h3>
+                    <span>1</span>
+                    Your Basic Info
+                </h3>
+
+                <!-- Name -->
+                <label>Name:</label>
+                <input type="text" required>
+
+                <!-- Email -->
+                <label>Email:</label>
+                <input type="email" required>
+
+                <!-- Password -->
+                <label>Password:</label>
+                <input type="password" required>
+
+                <!-- Age -->
+                <label>Age:</label>
+
+                <div class="radio">
+                    <input type="radio" name="age" value="Under 18" required>
+                    Under 18
+                </div>
+
+                <div class="radio">
+                    <input type="radio" name="age" value="Over 18">
+                    Over 18
+                </div>
+
+            </div>
+
+
+            <!-- Section 2: Your Profile -->
+            <div class="section">
+
+                <h3>
+                    <span>2</span>
+                    Your Profile
+                </h3>
+
+                <!-- Bio -->
+                <label>Bio:</label>
+                <textarea rows="3"></textarea>
+
+                <!-- Job Role -->
+                <label>Job Role:</label>
+
+                <select required>
+                    <option value="Front-End Developer">
+                        Front-End Developer
+                    </option>
+
+                    <option value="Back-End Developer">
+                        Back-End Developer
+                    </option>
+
+                    <option value="Full-Stack Developer">
+                        Full-Stack Developer
+                    </option>
+
+                    <option value="Designer">
+                        Designer
+                    </option>
+
+                    <option value="Software Engineer">
+                        Software Engineer
+                    </option>
+                </select>
+
+                <!-- Interests -->
+                <label>Interests:</label>
+
+                <div class="checkbox">
+                    <input type="checkbox" name="interest" value="Development">
+                    Development
+                </div>
+
+                <div class="checkbox">
+                    <input type="checkbox" name="interest" value="Design">
+                    Design
+                </div>
+
+                <div class="checkbox">
+                    <input type="checkbox" name="interest" value="Business">
+                    Business
+                </div>
+
+            </div>
+
+            <!-- Sign Up Button -->
+            <button type="submit">Sign Up</button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>

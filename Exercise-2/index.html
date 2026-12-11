@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive Registration Form</title>
+
+    <!-- Connect CSS File -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome 4 Icons -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>
+            Responsive Registration<br>
+            Form
+        </h2>
+
+        <form id="registrationForm">
+
+            <!-- Email -->
+            <div class="input-group">
+                <i class="fa fa-envelope"></i>
+                <input type="email" placeholder="Email" required>
+            </div>
+
+            <!-- Password -->
+            <div class="input-group">
+                <i class="fa fa-lock"></i>
+                <input type="password" id="password"
+                placeholder="Password" required>
+            </div>
+
+            <!-- Re-type Password -->
+            <div class="input-group">
+                <i class="fa fa-lock"></i>
+                <input type="password" id="confirmPassword"
+                placeholder="Re-type Password" required>
+            </div>
+
+            <!-- First Name and Last Name -->
+            <div class="name-group">
+
+                <div class="input-group">
+                    <i class="fa fa-user"></i>
+                    <input type="text" placeholder="First Name" required>
+                </div>
+
+                <div class="input-group">
+                    <i class="fa fa-user"></i>
+                    <input type="text" placeholder="Last Name" required>
+                </div>
+
+            </div>
+
+            <!-- Gender -->
+            <div class="gender">
+
+                <label>
+                    <input type="radio" name="gender"
+                    value="Male" required>
+                    Male
+                </label>
+
+                <label>
+                    <input type="radio" name="gender"
+                    value="Female">
+                    Female
+                </label>
+
+            </div>
+
+            <!-- Country -->
+            <select required>
+                <option value="">Select a country</option>
+                <option>India</option>
+                <option>USA</option>
+                <option>UK</option>
+                <option>Canada</option>
+                <option>Australia</option>
+            </select>
+
+            <!-- Terms and Conditions -->
+            <div class="check">
+                <input type="checkbox" required>
+                I agree with terms and conditions
+            </div>
+
+            <!-- Newsletter -->
+            <div class="check">
+                <input type="checkbox">
+                I want to receive the newsletter
+            </div>
+
+            <!-- Register Button -->
+            <button type="submit" id="registerBtn" disabled>
+                Register
+            </button>
+
+        </form>
+
+    </div>
+
+    <!-- JavaScript -->
+    <script>
+
+        const form = document.getElementById("registrationForm");
+        const button = document.getElementById("registerBtn");
+
+        function checkForm() {
+
+            const password = document.getElementById("password").value;
+            const confirmPassword = document.getElementById("confirmPassword").value;
+
+            button.disabled = !(form.checkValidity() &&
+                                password === confirmPassword);
+        }
+
+        form.addEventListener("input", checkForm);
+        form.addEventListener("change", checkForm);
+
+    </script>
+
+</body>
+</html>

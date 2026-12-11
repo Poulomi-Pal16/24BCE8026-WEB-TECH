@@ -1,0 +1,138 @@
+/* General Styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 10px;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+}
+
+/* Main Container */
+.container {
+    width: 585px;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 40px 30px 30px;
+    background-color: white;
+    border-radius: 8px;
+}
+
+/* Main Heading */
+h2 {
+    text-align: center;
+    font-size: 34px;
+    font-weight: bold;
+    margin: 20px 0 32px;
+}
+
+/* Section Heading */
+h3 {
+    font-size: 26px;
+    font-weight: bold;
+    color: #222;
+    margin: 30px 0 25px;
+}
+
+h3 span {
+    display: inline-block;
+    background-color: #55c786;
+    color: white;
+    width: 34px;
+    height: 34px;
+    text-align: center;
+    line-height: 34px;
+    border-radius: 50%;
+    margin-right: 8px;
+    font-size: 22px;
+}
+
+/* Labels */
+label {
+    display: block;
+    font-size: 22px;
+    color: #222;
+    margin: 25px 0 8px;
+}
+
+/* Text Input Fields */
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    height: 47px;
+    border: none;
+    background-color: #e9eeee;
+    padding: 10px;
+    font-size: 18px;
+    outline: none;
+}
+
+/* Radio Buttons */
+.radio {
+    font-size: 22px;
+    margin: 5px 0;
+    color: #333;
+}
+
+.radio input {
+    width: 19px;
+    height: 19px;
+    margin-right: 7px;
+    vertical-align: middle;
+}
+
+/* Bio Textarea */
+textarea {
+    width: 100%;
+    height: 95px;
+    border: none;
+    background-color: #e9eeee;
+    padding: 10px;
+    font-size: 18px;
+    outline: none;
+    resize: vertical;
+}
+
+/* Job Role Dropdown */
+select {
+    width: 100%;
+    height: 49px;
+    border: none;
+    background-color: #e9eeee;
+    padding: 10px;
+    font-size: 18px;
+    color: #333;
+}
+
+/* Interests Checkboxes */
+.checkbox {
+    font-size: 22px;
+    margin: 8px 0;
+    color: #333;
+}
+
+.checkbox input {
+    width: 19px;
+    height: 19px;
+    margin-right: 7px;
+    vertical-align: middle;
+}
+
+/* Sign Up Button */
+button {
+    width: 100%;
+    height: 59px;
+    margin-top: 25px;
+    border: none;
+    background-color: #4bc77c;
+    color: white;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #3caf69;
+}
