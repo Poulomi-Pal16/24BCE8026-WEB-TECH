@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Form</title>
+
+  <!-- Loads Google Fonts (Poppins) & Font Awesome 4.7.0 via jsDelivr -->
+  <script>
+    const links = [
+      "https://fonts.googleapis" + ".com/css2?family=Poppins:wght@400;500;600;700&display=swap",
+      "https://cdn.jsdelivr" + ".net/npm/font-awesome@4.7.0/css/font-awesome.min.css"
+    ];
+    links.forEach(href => {
+      const link = document.createElement("link");
+      link.rel = "stylesheet";
+      link.href = href;
+      document.head.appendChild(link);
+    });
+  </script>
+
+  <!-- Your External CSS File -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="login-container">
+    <h1>Login</h1>
+
+    <form action="#" method="post">
+      <!-- Username -->
+      <div class="input-group">
+        <label for="username">Username</label>
+        <div class="input-box">
+          <i class="fa fa-user-o" aria-hidden="true"></i>
+          <input type="text" id="username" placeholder="Type your username" required>
+        </div>
+      </div>
+
+      <!-- Password -->
+      <div class="input-group">
+        <label for="password">Password</label>
+        <div class="input-box">
+          <i class="fa fa-lock" aria-hidden="true"></i>
+          <input type="password" id="password" placeholder="Type your password" required>
+        </div>
+      </div>
+
+      <!-- Forgot Password -->
+      <div class="forgot-pass">
+        <a href="#">Forgot password?</a>
+      </div>
+
+      <!-- Submit Button -->
+      <button type="submit" class="btn-login">LOGIN</button>
+    </form>
+
+    <!-- Social Media Icons -->
+    <div class="social-login">
+      <p class="sub-text">Or Sign Up Using</p>
+      <div class="social-icons">
+        <a href="#" class="social-icon fb" aria-label="Facebook">
+          <i class="fa fa-facebook"></i>
+        </a>
+        <a href="#" class="social-icon tw" aria-label="Twitter">
+          <i class="fa fa-twitter"></i>
+        </a>
+        <a href="#" class="social-icon gg" aria-label="Google">
+          <i class="fa fa-google"></i>
+        </a>
+      </div>
+    </div>
+
+    <!-- Bottom Sign Up -->
+    <div class="bottom-signup">
+      <p class="sub-text">Or Sign Up Using</p>
+      <a href="#" class="signup-btn">SIGN UP</a>
+    </div>
+  </div>
+
+</body>
+</html>
