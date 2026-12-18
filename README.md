@@ -9,6 +9,7 @@ Web Technologies Class exercises and assignments.
 | [Exercise 1](./THEORY/Exercise-1/) | 11-12-2026 | HTML table layout built using `rowspan` and `colspan` attributes | [View Live](https://poulomi-pal16.github.io/24BCE8026-WEB-TECH/THEORY/Exercise-1/) |
 | [Exercise 2](./THEORY/Exercise-2/) | 11-12-2026 | Responsive Registration Form with email, password validation, gender, country dropdown, external CSS, and Font Awesome v4 icons | [View Live](https://poulomi-pal16.github.io/24BCE8026-WEB-TECH/THEORY/Exercise-2/) |
 | [Exercise 3](./THEORY/Exercise-3/) | 11-12-2026 | Two-section Sign Up Form (Basic Info & Profile) with radio buttons, textarea, select menu, checkboxes, and external CSS | [View Live](https://poulomi-pal16.github.io/24BCE8026-WEB-TECH/THEORY/Exercise-3/) |
+| [Exercise 4](./THEORY/Exercise-4/) | 18-12-2026 | Responsive sidebar navigation menu built with Bootstrap 5, Bootstrap Icons, and external CSS | [View Live](https://poulomi-pal16.github.io/24BCE8026-WEB-TECH/THEORY/Exercise-4/) |
 
 ## Lab
 
